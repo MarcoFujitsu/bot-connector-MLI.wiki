@@ -15,7 +15,7 @@
 # Create a new connector in the bot-connector by POSTing the following JSON to [[http://localhost:8080/v1/connectors]]
 <code>{ 
 	"url" : "http://localhost:5000"
-}</code><br><br>
+}</code> 
 This will point the connector to use our local bot logic. Note the channel id returned as a GUID ; we will need it later
 # Create a Kik bot by following directives at https://dev.kik.com
 # Note the api key and the bot name. We will need it when creating our kik channel
