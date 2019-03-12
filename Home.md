@@ -1,6 +1,6 @@
 	1. Install and/or run mongodb
 	2. Install and/or run a redis server
-	3. Clone the bot connector repo at https://github.com/SAPConversationalAI/bot-connector.git
+	3. Clone the bot connector repo at **https://github.com/SAPConversationalAI/bot-connector.git**
 	4. Install yarn (recommend globally) with npm install -g yarn
 	5. Once yarn has been installed, run yarn install in bot connector folder (this takes some time)
 	6. Open the folder in VS Code (code .) 
