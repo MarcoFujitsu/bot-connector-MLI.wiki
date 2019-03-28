@@ -12,7 +12,12 @@
 * In config/development.js , change the value for the port in the server object to 8080
 * Create a local bot, and host it. Example bot from SAP CA github is running on localhost, 5000
 * Run the bot-connector. Option: type yarn start:dev. Other options are available, e.g. from VS Code
-* Create a new connector in the bot-connector by POSTing the following JSON to [[http://localhost:8080/v1/connectors]] This will point the connector to use our local bot logic. Note the channel id returned as a GUID ; we will need it later<br/><code>{ "url" : "http://localhost:5000" }</code>
+* Create a new connector in the bot-connector by POSTing the following JSON to [[http://localhost:8080/v1/connectors]] This will point the connector to use our local bot logic. Note the channel id returned as a GUID ; we will need it later
+```
+{ 
+	"url" : "http://localhost:5000" 
+}
+```
 * Create a Kik bot by following directives at https://dev.kik.com
 * Note the api key and the bot name. We will need it when creating our kik channel
 * Create a channel by POSTing the following JSON to http://localhost:8080/v1/connectors/<<connectorguid>>/channels
