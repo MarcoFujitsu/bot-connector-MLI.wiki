@@ -1,5 +1,6 @@
 *  Install and/or run mongodb
 *  Install and/or run a redis server
+*  Install a local webserver. IIS on windows will do fine
 *  Clone the bot connector repo at [[https://github.com/SAPConversationalAI/bot-connector.git]]
 *  Install yarn (recommend globally) with npm install -g yarn
 *  Once yarn has been installed, run yarn install in bot connector folder (this takes some time)
@@ -20,6 +21,6 @@ tbd
   "slug" : "<<make a name "
 }
 ```
-* Please note, userName is case sensitive. Also, webhook must be HTTPS otherwise kik won't accept it
+*  Clone the webchat github repo at https://github.com/SAPConversationalAI/Webchat.git
+*  Build the webchat project, and copy the webchat.js and webchat.js.map to your local webserver folder. Usually c:\inetpub\wwwroot
 
-*  Make sure everything is running, then post a message to the bot via kik messenger on your phone. 
