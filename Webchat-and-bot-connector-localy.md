@@ -12,7 +12,7 @@ module.exports = {
   db: {
     host: 'localhost',
     port: 27017,
-    dbName: 'gromit-test',
+    dbName: 'botconnectorlocal',
   },
   server: {
     port: 8080,
