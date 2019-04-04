@@ -8,7 +8,29 @@
 *  Create a new file called development.js in the subfolder config
 *  Open config/development.js and paste the following code
 ```
-tbd
+module.exports = {
+  db: {
+    host: 'localhost',
+    port: 27017,
+    dbName: 'gromit-test',
+  },
+  server: {
+    port: 8080,
+  },
+  redis: {
+    port: 6379,
+    host: 'localhost',
+    auth: '',
+    db: 14,
+    options: {}, // see https://github.com/mranney/node_redis#rediscreateclient
+  },
+  base_url: 'http://localhost:8080',
+  skillsBuilderUrl: 'http://localhost:5000/',
+  facebook_app_id: '1234567890123456',
+  facebook_app_secret: 'abcewfnjrefu340bg3',
+  facebook_app_webhook_token: '',
+}
+
 ```
 *  Create a bot on the SAP CAI Bot Builder. Once created, copy the request token for later use
 *  Run the bot-connector. Option: type yarn start:dev. Other options are available, e.g. from VS Code
